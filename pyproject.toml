@@ -1,0 +1,9 @@
+[project]
+name = "hitblow-kata"
+version = "0.0.0"
+description = "第1回 ブレスト活動の土台（Hit & Blow ゲーム）"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
